@@ -80,13 +80,13 @@ footer{padding:28px 0;border-top:1px solid var(--l);color:var(--m);font:12px ui-
 .vlist li{border-left:2px solid var(--a);padding:1px 0 1px 13px}
 .vt{display:block;font-size:14.5px;line-height:1.42;color:var(--tx)}
 .vm{display:block;margin-top:5px;font:11.5px ui-monospace,Consolas,monospace;letter-spacing:.06em;color:var(--m);text-transform:uppercase}
-.proofrow{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:20px 0 0}
-.prooffig{flex:0 1 420px;max-width:420px;margin:0;background:var(--c);border:1px solid var(--l);border-radius:12px;overflow:hidden}
+.proofrow{display:flex;flex-direction:column;gap:16px;margin:20px 0 0}
+.prooffig{width:100%;max-width:100%;margin:0;background:#fff;border:1px solid #cfd6dd;border-radius:14px;overflow:hidden;box-shadow:0 1px 0 #ffffff0a}
 .prooffig a{display:block}
 .prooffig img{width:100%;height:auto;display:block;background:#fff}
 .prooffig figcaption{padding:12px 14px}
-.prooffig b{display:block;font-size:13.5px;line-height:1.35}
-.prooffig span{display:block;color:var(--m);font-size:12px;margin-top:3px}
+.prooffig b{display:block;font-size:13.5px;line-height:1.35;color:#0e1013}.prooffig .zoom{display:none}
+.prooffig span{display:block;color:#5a636d;font-size:12px;margin-top:3px}@media(max-width:560px){.prooffig .zoom{display:block;margin-top:6px;font:11px ui-monospace,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;color:#0b6b3a}}
 .prooffig.wide{flex:1 1 100%;max-width:620px}@media(max-width:560px){.proofrow{gap:12px}.prooffig,.prooffig.wide{flex:1 1 100%;max-width:100%}.vt{font-size:14px}}
 </style><style>.tl>div{min-width:0!important}.proofrow,.prooffig{min-width:0!important}.prooffig img{max-width:100%}</style></head><body><div id="prog"></div>
 <nav><div class="w"><a class="logo" href="#top"><b>&gt;_</b> MOHAMED.HANY</a>
@@ -113,8 +113,8 @@ footer{padding:28px 0;border-top:1px solid var(--l);color:var(--m);font:12px ui-
 <li><span class="vt">Session Token Remains Valid After Logout (No Server-Side Session Invalidation)</span><span class="vm">Nov 30, 2026 · HackerOne · Duplicate</span></li>
 </ul>
 <div class="proofrow">
-<figure class="prooffig"><a href="h1-proof.png" target="_blank" rel="noopener" title="Open the full-size image"><img loading="lazy" src="h1-proof.png" alt="HackerOne submission history, November to December 2026, with report IDs blacked out"></a><figcaption><b>HackerOne submission history, Nov - Dec 2026</b><span>Report IDs are blacked out.</span></figcaption></figure>
-<figure class="prooffig wide"><a href="bugcrowd-proof.png" target="_blank" rel="noopener" title="Open the full-size image"><img loading="lazy" src="bugcrowd-proof.png" alt="Bugcrowd submission history, one report from December 2026, with the programme name blacked out"></a><figcaption><b>Bugcrowd submission history, Dec 25, 2026</b><span>Programme name is blacked out.</span></figcaption></figure>
+<figure class="prooffig"><a href="h1-proof.png" target="_blank" rel="noopener" title="Open the full-size image"><img loading="lazy" src="h1-proof.png" alt="HackerOne submission history, November to December 2026, full account view"></a><figcaption><b>HackerOne submission history, Nov - Dec 2026</b><span class="zoom">Tap to open full size &#8599;</span></figcaption></figure>
+<figure class="prooffig"><a href="bugcrowd-proof.png" target="_blank" rel="noopener" title="Open the full-size image"><img loading="lazy" src="bugcrowd-proof.png" alt="Bugcrowd submission history, full submissions view, one report from December 2026"></a><figcaption><b>Bugcrowd submission history, Dec 25, 2026</b><span class="zoom">Tap to open full size &#8599;</span></figcaption></figure>
 </div>
 </div></div>
 </div></div></section>
